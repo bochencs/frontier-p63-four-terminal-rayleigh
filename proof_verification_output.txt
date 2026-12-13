@@ -1,0 +1,4 @@
+4096 binary supports on two stars plus four direct edges: PASS
+96 seeded integer cases through 24 stars: PASS
+40 full stars, 166 edges including probes: exact strict sign PASS
+Integer forest DP agrees with rational square budgets. Universal proof in Proof.md.
